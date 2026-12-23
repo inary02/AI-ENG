@@ -1,0 +1,15 @@
+خطوات التشغيل
+
+1) ادخل console.firebase.google.com بحساب Google وأنشئ مشروعاً جديداً.
+2) أضف تطبيق ويب (رمز </>) وانسخ القيم apiKey و authDomain و projectId و appId إلى ملف config.js.
+3) Authentication ← Sign-in method ← فعّل Email/Password.
+   ثم من Users ← Add user أنشئ حسابك، وانسخ User UID.
+4) Firestore Database ← Create database (وضع production).
+   من تبويب Rules الصق محتوى firestore.rules بعد وضع UID حسابك مكان النص العربي، ثم Publish.
+5) ادخل app.netlify.com/drop واسحب المجلد كله إليه، وسجّل حساباً حتى يبقى الرابط.
+6) افتح الرابط، اضغط «دخول المطوّر»، ثم أضف المواد والمحاضرات وروابط Google Drive
+   (اجعل مشاركة كل ملف: أي شخص لديه الرابط - مشاهد).
+
+التثبيت عند المستخدمين
+- أندرويد (Chrome): زر «ثبّت التطبيق»، أو القائمة ⋮ ثم «تثبيت التطبيق».
+- آيفون (Safari): زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».
